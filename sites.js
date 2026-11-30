@@ -123,6 +123,23 @@ window.SITES = [
     "notes": "保健 1単元 現代社会と健康 09〜19（喫煙・飲酒・薬物乱用・精神疾患・感染症・性感染症・意思決定・環境づくり）と特設⑦⑧⑪⑫。まとめ・穴埋め・一問一答、赤シート"
   },
   {
+    "id": "kagaku-kiso-matome",
+    "title": "【1年2学期期末テスト範囲】化学基礎まとめ（酸と塩基）",
+    "category": "study",
+    "subject": "化学",
+    "kind": "まとめ",
+    "range": "1年2学期期末テスト範囲",
+    "url": "https://youki29.github.io/kagaku-kiso-matome/",
+    "repo": "youki29/kagaku-kiso-matome",
+    "source": "MyApps/kagaku_kiso_matome",
+    "preview": "kagaku",
+    "visibility": "unlisted",
+    "status": "live",
+    "created": "2026-11-30",
+    "updated": "2026-11-30",
+    "notes": "化学基礎 2章 酸と塩基（酸と塩基の定義・価数・電離度、水素イオン濃度とpH・指示薬、中和反応と塩、中和滴定・器具・滴定曲線、食酢の中和滴定実験）。まとめ・穴埋め・一問一答、赤シート"
+  },
+  {
     "id": "joho-matome",
     "title": "【1年2学期期末テスト範囲】情報Ⅰまとめ（データの活用と情報システム）",
     "category": "study",

@@ -106,6 +106,23 @@ window.SITES = [
     "notes": "生物基礎プリント 3-7 免疫①・3-8 免疫②・4-1 植生と環境から作成。まとめ・流れ・穴埋め・一問一答、赤シート"
   },
   {
+    "id": "hoken-matome",
+    "title": "【1年2学期期末テスト範囲】保健まとめ（現代社会と健康）",
+    "category": "study",
+    "subject": "保健",
+    "kind": "まとめ",
+    "range": "1年2学期期末テスト範囲",
+    "url": "https://youki29.github.io/hoken-matome/",
+    "repo": "youki29/hoken-matome",
+    "source": "MyApps/hoken_matome",
+    "preview": "hoken",
+    "visibility": "unlisted",
+    "status": "live",
+    "created": "2026-11-30",
+    "updated": "2026-11-30",
+    "notes": "保健 1単元 現代社会と健康 09〜19（喫煙・飲酒・薬物乱用・精神疾患・感染症・性感染症・意思決定・環境づくり）と特設⑦⑧⑪⑫。まとめ・穴埋め・一問一答、赤シート"
+  },
+  {
     "id": "joho-matome",
     "title": "【1年2学期期末テスト範囲】情報Ⅰまとめ（データの活用と情報システム）",
     "category": "study",

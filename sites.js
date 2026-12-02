@@ -68,7 +68,7 @@ window.SITES = [
     "visibility": "unlisted",
     "status": "live",
     "created": "2026-11-21",
-    "updated": "2026-11-26",
+    "updated": "2026-12-02",
     "notes": "ヴェルサイユ体制〜ファシズム。まとめ・年表・穴埋め・一問一答、赤シート機能。1ファイル index.html"
   },
   {
@@ -85,7 +85,7 @@ window.SITES = [
     "visibility": "unlisted",
     "status": "live",
     "created": "2026-11-21",
-    "updated": "2026-11-26",
+    "updated": "2026-12-02",
     "notes": "地理プリント（南アジア・43〜53）から作成。まとめ・年表・穴埋め・一問一答、赤シート。歴史総合まとめと同じ形式"
   },
   {
@@ -102,7 +102,7 @@ window.SITES = [
     "visibility": "unlisted",
     "status": "live",
     "created": "2026-11-21",
-    "updated": "2026-11-21",
+    "updated": "2026-12-02",
     "notes": "生物基礎プリント 3-7 免疫①・3-8 免疫②・4-1 植生と環境から作成。まとめ・流れ・穴埋め・一問一答、赤シート"
   },
   {
@@ -119,7 +119,7 @@ window.SITES = [
     "visibility": "unlisted",
     "status": "live",
     "created": "2026-11-30",
-    "updated": "2026-11-30",
+    "updated": "2026-12-02",
     "notes": "保健 1単元 現代社会と健康 09〜19（喫煙・飲酒・薬物乱用・精神疾患・感染症・性感染症・意思決定・環境づくり）と特設⑦⑧⑪⑫。まとめ・穴埋め・一問一答、赤シート"
   },
   {
@@ -136,7 +136,7 @@ window.SITES = [
     "visibility": "unlisted",
     "status": "live",
     "created": "2026-11-30",
-    "updated": "2026-11-30",
+    "updated": "2026-12-02",
     "notes": "化学基礎 2章 酸と塩基（酸と塩基の定義・価数・電離度、水素イオン濃度とpH・指示薬、中和反応と塩、中和滴定・器具・滴定曲線、食酢の中和滴定実験）。まとめ・穴埋め・一問一答、赤シート"
   },
   {
@@ -170,7 +170,7 @@ window.SITES = [
     "visibility": "unlisted",
     "status": "live",
     "created": "2026-11-21",
-    "updated": "2026-11-21",
+    "updated": "2026-12-02",
     "notes": "授業スライド 教21〜27（データ収集・分析・回帰・移動平均・モデル化・情報システム）。Excel関数タブ付き。プログラミングは別サイト"
   },
   {
@@ -187,7 +187,7 @@ window.SITES = [
     "visibility": "unlisted",
     "status": "live",
     "created": "2026-11-21",
-    "updated": "2026-11-21",
+    "updated": "2026-12-02",
     "notes": "実問07〜10＋教26 PKシミュレーション。出力予想タブ付き。出力は実際に実行して確認済み"
   },
   {

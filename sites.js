@@ -140,6 +140,23 @@ window.SITES = [
     "notes": "化学基礎 2章 酸と塩基（酸と塩基の定義・価数・電離度、水素イオン濃度とpH・指示薬、中和反応と塩、中和滴定・器具・滴定曲線、食酢の中和滴定実験）。まとめ・穴埋め・一問一答、赤シート"
   },
   {
+    "id": "chiri-kakomon",
+    "title": "【1年2学期期末テスト範囲】地理総合 過去問（2025年度 2学期期末）",
+    "category": "study",
+    "subject": "地理",
+    "kind": "過去問",
+    "range": "1年2学期期末テスト範囲",
+    "url": "https://youki29.github.io/chiri-kakomon/",
+    "repo": "youki29/chiri-kakomon",
+    "source": "MyApps/chiri_kakomon",
+    "preview": "chiri-kakomon",
+    "visibility": "unlisted",
+    "status": "live",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "notes": "地理総合 2025年度2学期期末考査の全10問（日露の国境、鉄のカーテン・GDP・ソ連の国境、ヨーロッパ各地の産業と言語、資源・穀物の統計、正誤問題、EUの集合図・グラフ、EUの年表、地中海周辺、アメリカの地図、ロシアと周辺諸国）。その場で解いて答え合わせ、全問に解説"
+  },
+  {
     "id": "joho-matome",
     "title": "【1年2学期期末テスト範囲】情報Ⅰまとめ（データの活用と情報システム）",
     "category": "study",

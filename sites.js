@@ -107,7 +107,7 @@ window.SITES = [
   },
   {
     "id": "seibutsu-kiso-anki",
-    "title": "【1年2学期期末テスト範囲】生物基礎 一問一答・暗記カード（免疫・植生と遷移）",
+    "title": "【1年2学期期末テスト範囲】生物基礎ワーク（免疫・植生と遷移）",
     "category": "study",
     "subject": "生物",
     "kind": "一問一答",

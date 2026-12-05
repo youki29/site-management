@@ -102,8 +102,25 @@ window.SITES = [
     "visibility": "unlisted",
     "status": "live",
     "created": "2026-11-21",
-    "updated": "2026-12-02",
-    "notes": "生物基礎プリント 3-7 免疫①・3-8 免疫②・4-1 植生と環境から作成。まとめ・流れ・穴埋め・一問一答、赤シート"
+    "updated": "2026-12-05",
+    "notes": "生物基礎プリント 3-7 免疫①・3-8 免疫②・4-1 植生と環境から作成。まとめ・流れ（免疫の分岐図、ステップ表示）・穴埋め・一問一答、赤シート"
+  },
+  {
+    "id": "seibutsu-kiso-anki",
+    "title": "【1年2学期期末テスト範囲】生物基礎 一問一答・暗記カード（免疫・植生と遷移）",
+    "category": "study",
+    "subject": "生物",
+    "kind": "一問一答",
+    "range": "1年2学期期末テスト範囲",
+    "url": "https://youki29.github.io/seibutsu-kiso-matome/anki/",
+    "repo": "youki29/seibutsu-kiso-matome",
+    "source": "MyApps/seibutsu_kiso_matome/anki",
+    "preview": "seibutsu-anki",
+    "visibility": "noindex",
+    "status": "live",
+    "created": "2026-12-05",
+    "updated": "2026-12-05",
+    "notes": "生体防御・自然免疫、獲得免疫、免疫と生活、植生と光、遷移と土壌の127問。一問一答（答えを隠せる）、暗記カード（覚えたチェック）、まとめ表17個（免疫の細胞、自然免疫と獲得免疫、一次応答と二次応答、ABO式血液型、陽生植物と陰生植物、乾性遷移の段階など）"
   },
   {
     "id": "hoken-matome",
@@ -236,7 +253,7 @@ window.SITES = [
     "visibility": "noindex",
     "status": "live",
     "created": "2026-11-23",
-    "updated": "2026-11-26",
+    "updated": "2026-12-03",
     "notes": "⑨ロシアと周辺諸国・⑩アングロアメリカ"
   }
 ];

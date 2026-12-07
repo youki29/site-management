@@ -68,8 +68,8 @@ window.SITES = [
     "visibility": "unlisted",
     "status": "live",
     "created": "2026-11-21",
-    "updated": "2026-12-02",
-    "notes": "ヴェルサイユ体制〜ファシズム。まとめ・年表・穴埋め・一問一答、赤シート機能。1ファイル index.html"
+    "updated": "2026-12-07",
+    "notes": "ヴェルサイユ体制〜日中戦争。ナチスはなぜ支持された？・日中戦争への道を含む。まとめ・年表・穴埋め・一問一答・解く、赤シート機能。1ファイル index.html"
   },
   {
     "id": "chiri-sogo-matome",

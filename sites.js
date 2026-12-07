@@ -106,6 +106,23 @@ window.SITES = [
     "notes": "生物基礎プリント 3-7 免疫①・3-8 免疫②・4-1 植生と環境から作成。まとめ・流れ（免疫の分岐図、ステップ表示）・穴埋め・一問一答、赤シート"
   },
   {
+    "id": "rekishi-sogo-anki",
+    "title": "【1年2学期期末テスト範囲】歴史総合 一問一答",
+    "category": "study",
+    "subject": "歴史",
+    "kind": "一問一答",
+    "range": "1年2学期期末テスト範囲",
+    "url": "https://youki29.github.io/rekishi-sogo-matome/anki/",
+    "repo": "youki29/rekishi-sogo-matome",
+    "source": "MyApps/rekishi_sogo_matome/anki",
+    "preview": "rekishi-anki",
+    "visibility": "noindex",
+    "status": "live",
+    "created": "2026-12-07",
+    "updated": "2026-12-07",
+    "notes": "ヴェルサイユ体制〜日中戦争、大衆の政治参加、消費社会と大衆文化の一問一答184問。暗記カード（タップで答え・答え→問題の反対・順番どおり出題・覚えたチェック）と4択で解く（間違えた問題の解き直し）"
+  },
+  {
     "id": "seibutsu-kiso-anki",
     "title": "【1年2学期期末テスト範囲】生物基礎ワーク（免疫・植生と遷移）",
     "category": "study",

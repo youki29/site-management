@@ -39,6 +39,22 @@ window.SITES = [
     "notes": "副詞（いつしか〜あなかしこ）・動詞（ためらふ〜すまふ）50語。単語・意味・例文と訳の表、赤シート、覚えたチェック"
   },
   {
+    "id": "kobun-jodoshi-matome",
+    "title": "古文 助動詞まとめ（小テスト④⑤）",
+    "category": "study",
+    "subject": "国語",
+    "kind": "古文助動詞",
+    "url": "https://youki29.github.io/kobun-tango-matome/jodoshi/",
+    "repo": "youki29/kobun-tango-matome",
+    "source": "MyApps/kobun_tango_matome/jodoshi",
+    "preview": "kobun-jodoshi",
+    "visibility": "noindex",
+    "status": "live",
+    "created": "2026-12-09",
+    "updated": "2026-12-09",
+    "notes": "けむ・らむ・まじ・じ・らし・めり・ごとし・やうなり・まほし・たし・まし の意味・活用・接続。接続別・意味別の早見表、赤シート、一問一答（暗記カード・4択で解く）115問"
+  },
+  {
     "id": "eibunpou-matome",
     "title": "英文法まとめノート",
     "category": "study",
